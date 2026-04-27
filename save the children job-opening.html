@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Job Opening - Save the Children</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #000;
+    background: #fff;
+    padding: 20px;
+  }
+
+  .page {
+    max-width: 900px;
+    margin: 0 auto;
+    background: #fff;
+  }
+
+  /* Header */
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .header h1 {
+    font-size: 20px;
+    font-weight: bold;
+  }
+
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .logo-icon {
+    width: 28px;
+    height: 28px;
+  }
+
+  .logo-text {
+    color: #e2231a;
+    font-weight: bold;
+    font-size: 15px;
+  }
+
+  /* Title block */
+  .title-block {
+    text-align: center;
+    margin-bottom: 12px;
+  }
+
+  .title-block h2 {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 4px;
+  }
+
+  .title-block .meta {
+    font-size: 13px;
+  }
+
+  /* Image strip */
+  .images {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 5px;
+    margin-bottom: 15px;
+  }
+
+  .images img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    display: block;
+  }
+
+  /* Body text */
+  p {
+    margin-bottom: 10px;
+    text-align: justify;
+  }
+
+  /* Section heading (bold + underlined like the PDF) */
+  .section-heading {
+    font-weight: bold;
+    text-decoration: underline;
+    margin-top: 14px;
+    margin-bottom: 6px;
+  }
+
+  /* Position blocks */
+  .position-title {
+    font-weight: bold;
+    text-decoration: underline;
+    margin-top: 12px;
+    margin-bottom: 4px;
+  }
+
+  .sub-label {
+    margin-bottom: 4px;
+  }
+
+  ul {
+    margin: 4px 0 8px 20px;
+    padding: 0;
+  }
+
+  ul li {
+    margin-bottom: 4px;
+  }
+
+  .requirements strong,
+  .req-label {
+    font-weight: bold;
+  }
+
+  /* Bullet points list */
+  .breakthroughs {
+    margin: 6px 0 10px 20px;
+  }
+
+  .breakthroughs li {
+    margin-bottom: 3px;
+  }
+
+  /* Application banner */
+  .app-banner {
+    background: #c0392b;
+    color: #fff;
+    text-align: center;
+    font-weight: bold;
+    padding: 8px;
+    margin: 15px 0 10px;
+  }
+
+  .app-info {
+    text-align: center;
+    margin-bottom: 8px;
+  }
+
+  .app-info .email {
+    font-weight: bold;
+    color: #0066cc;
+  }
+
+  .app-info a {
+    color: #0066cc;
+  }
+
+  .footer-note {
+    margin-top: 10px;
+    font-size: 13px;
+  }
+
+  /* ===== Responsive ===== */
+  @media (max-width: 768px) {
+    body { padding: 12px; font-size: 13px; }
+    .header h1 { font-size: 18px; }
+    .images { grid-template-columns: repeat(3, 1fr); }
+    .images img { height: 100px; }
+    .images img:nth-child(4),
+    .images img:nth-child(5) { display: none; }
+  }
+
+  @media (max-width: 480px) {
+    body { padding: 10px; font-size: 13px; }
+    .header { flex-direction: row; }
+    .header h1 { font-size: 16px; }
+    .logo-text { font-size: 13px; }
+    .logo-icon { width: 24px; height: 24px; }
+    .images { grid-template-columns: repeat(2, 1fr); gap: 4px; }
+    .images img { height: 90px; }
+    .images img:nth-child(3) { display: none; }
+    p, ul li { text-align: left; }
+    .app-banner { font-size: 13px; padding: 7px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="page">
+
+  <!-- Header -->
+  <div class="header">
+    <h1>JOB OPENING</h1>
+    <div class="logo">
+      <svg class="logo-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <path d="M50 92 C30 80 12 64 12 42 C12 28 23 18 35 18 C42 18 47 22 50 28 C53 22 58 18 65 18 C77 18 88 28 88 42 C88 64 70 80 50 92 Z" fill="#e2231a"/>
+        <circle cx="50" cy="48" r="6" fill="white"/>
+        <path d="M50 54 Q42 60 42 68 L58 68 Q58 60 50 54 Z" fill="white"/>
+      </svg>
+      <span class="logo-text">Save the Children</span>
+    </div>
+  </div>
+
+  <!-- Title -->
+  <div class="title-block">
+    <h2>PROJECT - Education, Health and Sanitation</h2>
+    <div class="meta">Job Type: Contract based for 14 years | Job Location: Home District | No. of Vacancies: 450</div>
+  </div>
+
+  <!-- Images -->
+  <div class="images">
+    <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400&q=80" alt="Children" />
+    <img src="https://images.unsplash.com/photo-1497486751825-1233686d5d80?w=400&q=80" alt="Education" />
+    <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=400&q=80" alt="Children in classroom" />
+    <img src="https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?w=400&q=80" alt="Healthcare" />
+    <img src="https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?w=400&q=80" alt="Sanitation" />
+  </div>
+
+  <!-- Intro -->
+  <p>
+    Save the Children invites applications for the above-mentioned position. We are committed to equal employment opportunities, regardless of gender, sexual orientation, race, colour, ethnic origin, nationality, disability, age, or beliefs and religion. We are committed to diversifying our staff to better represent the communities we serve and actively welcome underrepresented groups to apply.
+  </p>
+
+  <!-- The Opportunity -->
+  <div class="section-heading">The Opportunity</div>
+  <p>
+    Build a Bright Future! Join our organization and enrich children's lives through education, health, and sanitation initiatives. Ensure child protection, advance their education, safeguard their rights, and promote healthy living. Bring positive change to communities with your skills—contribute to every child's smile. We care deeply for our employees—providing respect, dignity, and a supportive work environment. Secure future arrangements and abundant opportunities for career development are offered. Regular training, skill enhancement, and promotions will brighten your professional journey. Apply now and join this noble mission for child welfare!
+  </p>
+
+  <!-- Position 1 -->
+  <div class="position-title">Position: Education Inspector | Vacancies: 40</div>
+  <div class="sub-label">Qualifications and Experience:</div>
+  <ul>
+    <li>Candidates with a Postgraduate degree in any subject and a 4-year Bachelor's degree from any recognized university can apply. (2nd division/class is not acceptable)</li>
+  </ul>
+  <p><strong>Requirements:</strong> Must have skills in school inspection, administrative supervision, teacher evaluation, and reporting. Knowledge of educational processes and policies is essential.</p>
+  <ul>
+    <li>At least 1 years' working experience in the relevant field including 1 year in management or supervisory position. (Freshers can apply)</li>
+  </ul>
+
+  <!-- Position 2 -->
+  <div class="position-title">Position: Assistant Teacher | Vacancies: 180</div>
+  <div class="sub-label">Qualifications and Experience:</div>
+  <ul>
+    <li>4 years Bachelor's degree/3 years equivalent degree from any recognized university. (Lowest 2nd division/class is acceptable)</li>
+  </ul>
+  <p><strong>Requirements:</strong> Teaching, student assessment, homework checking, and classroom management skills are required. Patience and creativity are essential in teaching.</p>
+  <ul>
+    <li>Experienced and skilled candidates in teaching profession will be given preference. (Freshers can apply)</li>
+  </ul>
+
+  <!-- Position 3 -->
+  <div class="position-title">Position: Upazila Inspector | Vacancies: 60</div>
+  <div class="sub-label">Qualifications and Experience:</div>
+  <ul>
+    <li>4 years Bachelor's degree/3 years equivalent degree from any recognized university. (Lowest 2nd division/class is acceptable) (Freshers can apply)</li>
+  </ul>
+  <p><strong>Requirements:</strong> Supervision at the upazila level, report preparation, teacher/school management and administrative skills are required. Computer knowledge is a must.</p>
+
+  <!-- Position 4 -->
+  <div class="position-title">Position: Community Manager | Vacancies: 75</div>
+  <div class="sub-label">Qualifications and Experience:</div>
+  <ul>
+    <li>H.S.C./equivalent candidates from any recognized higher secondary school can apply. (Freshers can apply)</li>
+  </ul>
+  <p><strong>Requirements:</strong> Must have communication skills, problem solving, social media usage, data analysis, and teamwork abilities.</p>
+
+  <!-- Position 5 -->
+  <div class="position-title">Position: Union Health Worker | Vacancies: 95</div>
+  <div class="sub-label">Qualifications and Experience:</div>
+  <ul>
+    <li>S.S.C./equivalent candidates can apply.</li>
+  </ul>
+  <p><strong>Requirements:</strong> Must have skills in healthcare delivery, public awareness, disease control and reporting. Communication and mindset in local language is important.</p>
+
+  <!-- The Organization -->
+  <div class="section-heading">The Organization</div>
+  <p>
+    We work in over 100 countries around the world to help children affected by crises, or who need better healthcare, education and child protection. We also campaign and advocate at the highest levels for children's rights.
+  </p>
+  <p>We are working towards three breakthroughs in how the world treats children by 2030:</p>
+  <ul class="breakthroughs">
+    <li>No child dies from preventable causes before their 5th birthday</li>
+    <li>All children learn from a quality basic education and that,</li>
+    <li>Violence against children is no longer tolerated.</li>
+  </ul>
+  <p>
+    We know our employees play a vital role in achieving our ambitions for children. We value our employees and offer them a meaningful and rewarding career.
+  </p>
+
+  <!-- Application Banner -->
+  <div class="app-banner">Application Information | Application deadline: May 10, 2026</div>
+
+  <div class="app-info">
+    Please apply using a cover letter and an up-to-date CV as a single document. Please also include details of your current remuneration and salary expectations.
+  </div>
+
+  <div class="app-info">
+    <strong>To apply, please email:</strong>
+    <a href="mailto:info.savethechildren.org@gmail.com" class="email">info.savethechildren.org@gmail.com</a>
+  </div>
+
+  <div class="app-info">
+    Only short-listed candidates will be invited for an interview 'Save the Children promotes diversity in its workforce.'
+  </div>
+
+  <p class="footer-note">
+    We need to keep children safe, so our selection process reflects our commitment to the protection of children from abuse. All employees are expected to carry out their duties in accordance with our global anti-harassment policy.
+  </p>
+
+</div>
+
+</body>
+</html>
